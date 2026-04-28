@@ -1,0 +1,4 @@
+--- 28-04-2026 09:57:13 SQLite
+SELECT id FROM personagens WHERE vida BETWEEN 300 AND 500;
+
+

@@ -1,0 +1,42 @@
+--- 27-04-2026 11:23:05 SQLite
+SELECT nome, mana FROM personagens WHERE mana >200;
+
+
+
+
+--- 27-04-2026 11:24:27 SQLite
+SELECT nome, nivel FROM personagens order by nivel ASC;
+
+
+
+
+--- 27-04-2026 11:28:56 SQLite
+SELECT nome, poder FROM itens WHERE poder < 50;
+
+
+
+
+--- 27-04-2026 11:29:17 SQLite
+SELECT nome, poder FROM itens WHERE poder > 50;
+
+
+
+
+--- 27-04-2026 11:29:43 SQLite
+SELECT nome, poder FROM itens WHERE poder < 40;
+
+
+
+
+--- 27-04-2026 11:32:01 SQLite
+SELECT nome, valor FROM itens order by valor DESC LIMIT 3;
+
+
+
+
+--- 27-04-2026 11:33:23 SQLite
+SELECT nome, valor FROM itens order by valor ASC LIMIT 5;
+
+
+
+
